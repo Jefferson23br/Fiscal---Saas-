@@ -211,6 +211,8 @@ O proximo ciclo concentra-se em **compliance SPED, robustez operacional e govern
 
 ---
 
+Para acesso ao codigo solicite via Email: Jeffersonlima@jeffersonlima.net.br 
+
 ## Roadmap Curto Prazo
 
 - trilha de auditoria filtravel por periodo/evento na UI;
