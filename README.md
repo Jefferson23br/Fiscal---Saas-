@@ -209,13 +209,15 @@ pm2 save
 Projeto encontra-se em **estagio funcional avancado (MVP+ consolidado)**, com operacao fiscal ponta a ponta, controle de creditos parcelados e base multiempresa segura.  
 O proximo ciclo concentra-se em **compliance SPED, robustez operacional e governanca de dados** para maturidade de producao.
 
----
-
-Para acesso ao codigo solicite via Email: Jeffersonlima@jeffersonlima.net.br 
-
 ## Roadmap Curto Prazo
 
 - trilha de auditoria filtravel por periodo/evento na UI;
 - relatorios focados em SPED (inclusive blocos de controle de credito);
 - melhoria da fila assincrona de importacao com retries e observabilidade;
 - suite de testes automatizados para parser e regras fiscais.
+
+- ---
+
+Para acesso ao codigo solicite via Email: Jeffersonlima@jeffersonlima.net.br 
+
+Acesso https://mediumspringgreen-rail-800013.hostingersite.com/login/
